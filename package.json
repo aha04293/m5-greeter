@@ -4,7 +4,7 @@
   "description": "greeter app for EX288 mock exam 5",
   "main": "server.js",
   "scripts": {
-    "start": "node sever.js"
+    "start": "node server.js"
   },
   "engines": {
     "node": ">=18"
