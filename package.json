@@ -1,0 +1,12 @@
+{
+  "name": "greeter",
+  "version": "1.0.0",
+  "description": "greeter app for EX288 mock exam 5",
+  "main": "server.js",
+  "scripts": {
+    "start": "node sever.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+}
